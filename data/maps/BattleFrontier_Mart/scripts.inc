@@ -31,8 +31,8 @@ BattleFrontier_Mart_Pokemart:
 	.2byte ITEM_TM_VENOSHOCK
 	.2byte ITEM_TM_STEALTH_ROCK
 	.2byte ITEM_TM_TRICK_ROOM
-	.2byte ITEM_TM_GUARD_SWAP
-	.2byte ITEM_TM_POWER_SWAP
+	.2byte ITEM_TM_LUNGE
+	.2byte ITEM_TM_FAKE_OUT
 	pokemartlistend
 
 BattleFrontier_Mart_EventScript_OldMan::

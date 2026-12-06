@@ -2248,9 +2248,11 @@ bool8 ObjectMovingOnRockStairs(struct ObjectEvent *objectEvent, enum Direction d
             // directionOverwrite is only used for sideways stairs motion
             if (objectEvent->directionOverwrite)
                 return TRUE;
+			break;
         default:
             return FALSE;
         }
+	return FALSE;
     #else
         return FALSE;
     #endif
