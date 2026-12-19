@@ -84,7 +84,7 @@
 #define FLAG_EGG_MOVE_RELEARNER    0x3E // Egg Moves
 #define FLAG_TUTOR_MOVE_RELEARNER    0x3F // Tutor Moves
 #define FLAG_TEXT_SPEED_INSTANT    0x40 // Instant Text Speed
-#define FLAG_UNUSED_0x041    0x41 // Unused Flag
+#define FLAG_OWE_DISABLED    0x41 // Overworld Encounters Disabled
 #define FLAG_UNUSED_0x042    0x42 // Unused Flag
 #define FLAG_LANDMARK_CONCEALED_BULB    0x43 // Concealed Bulb
 #define FLAG_LANDMARK_MASTERS_FORGE    0x44 // Master's Forge

@@ -13166,7 +13166,7 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING(
 		"Plays rough with\n"
-		"the foe. May/n"
+		"the foe. May\n"
 		"lower Attack."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
@@ -13431,7 +13431,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 1200,
         .description = COMPOUND_STRING(
 		"Always goes first\n"
-		"and causes flinching."),
+		"and causes\n"
+		"flinching."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13708,7 +13709,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("TM98"),
         .price = 3000,
         .description = COMPOUND_STRING(
-		"Aquatic ramming move\n"
+		"Ramming move\n"
 		"that may lower the\n"
 		"foe's Defense."),
         .importance = I_REUSABLE_TMS,
@@ -13737,8 +13738,8 @@ const struct ItemInfo gItemsInfo[] =
         .price = 3000,
         .description = COMPOUND_STRING(
 		"Changes type and\n"
-		"and attack category\n"
-		"based on offense stats."),
+		"attack category\n"
+		"based on stats."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,

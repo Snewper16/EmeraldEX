@@ -6834,7 +6834,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Name: LORELEI
 Class: Elite Four Frlg
 Pic: Elite Four Lorelei Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
@@ -6936,7 +6936,7 @@ IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 Name: AGATHA
 Class: Elite Four Frlg
 Pic: Elite Four Agatha Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
@@ -7066,7 +7066,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Name: MISTY
 Class: Gym Leader Frlg
 Pic: Leader Misty Frlg
-Gender: Male
+Gender: Female
 Music: Female
 Items: Super Potion
 Double Battle: No
@@ -7132,7 +7132,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Name: ERIKA
 Class: Gym Leader Frlg
 Pic: Leader Erika Frlg
-Gender: Male
+Gender: Female
 Music: Female
 Items: Hyper Potion / Full Heal
 Double Battle: No
@@ -7266,7 +7266,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 Name: SABRINA
 Class: Gym Leader Frlg
 Pic: Leader Sabrina Frlg
-Gender: Male
+Gender: Female
 Music: Female
 Items: Hyper Potion / Hyper Potion / Full Heal
 Double Battle: No
@@ -13422,7 +13422,7 @@ IVs: 9 HP / 9 Atk / 9 Def / 9 SpA / 9 SpD / 9 Spe
 Name: LORELEI
 Class: Elite Four Frlg
 Pic: Elite Four Lorelei Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
@@ -13524,7 +13524,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Name: AGATHA
 Class: Elite Four Frlg
 Pic: Elite Four Agatha Frlg
-Gender: Male
+Gender: Female
 Music: Elite Four
 Items: Full Restore / Full Restore
 Double Battle: No
